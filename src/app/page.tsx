@@ -17,6 +17,7 @@ import {
 import { getCategories, getProducts, getSettings } from "@/lib/store";
 import { buildWhatsAppUrl } from "@/lib/business-hours";
 import { CatalogBrowser } from "@/components/CatalogBrowser";
+import { KartelalarSection } from "@/components/KartelalarSection";
 import { RfqForm } from "@/components/RfqForm";
 import { ContactSection } from "@/components/ContactSection";
 
@@ -244,6 +245,9 @@ export default function HomePage() {
           />
         </div>
       </section>
+
+      {/* C3. DIGITAL SWATCHES / KARTELALAR */}
+      <KartelalarSection whatsappNumber={settings.whatsappNumber} />
 
       {/* D. SERVICES SECTION (#hizmetler) */}
       <section id="hizmetler" className="scroll-mt-36 py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">

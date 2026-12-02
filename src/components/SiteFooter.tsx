@@ -54,6 +54,11 @@ export function SiteFooter({ settings, categories }: SiteFooterProps) {
                 </Link>
               </li>
               <li>
+                <Link href="/#kartelalar" className="hover:text-white transition-colors">
+                  Dijital Kartelalar
+                </Link>
+              </li>
+              <li>
                 <Link href="/#hizmetler" className="hover:text-white transition-colors">
                   Hizmetlerimiz
                 </Link>

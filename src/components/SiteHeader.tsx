@@ -16,6 +16,7 @@ interface SiteHeaderProps {
 const NAV_LINKS = [
   { href: "/", label: "Ana Sayfa" },
   { href: "/urunler", label: "Ürünler" },
+  { href: "/#kartelalar", label: "Dijital Kartelalar" },
   { href: "/#hizmetler", label: "Hizmetler" },
   { href: "/hakkimizda", label: "Hakkımızda" },
   { href: "/#teklif-al", label: "Teklif Al" },

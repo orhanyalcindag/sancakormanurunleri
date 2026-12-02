@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { getCategories, getProducts, getSettings } from "@/lib/store";
 import { CatalogBrowser } from "@/components/CatalogBrowser";
+import { KartelalarSection } from "@/components/KartelalarSection";
 
 export const dynamic = "force-dynamic";
 
@@ -47,6 +48,10 @@ export default async function UrunlerPage({
           whatsappNumber={settings.whatsappNumber}
           initialCategorySlug={params.kategori || "all"}
         />
+      </div>
+
+      <div className="mt-16">
+        <KartelalarSection whatsappNumber={settings.whatsappNumber} />
       </div>
     </div>
   );
