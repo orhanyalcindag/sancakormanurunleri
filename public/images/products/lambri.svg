@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="100%" stop-color="#DFD4C4"/>
+    </linearGradient>
+    <linearGradient id="boardA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7BC8A"/>
+      <stop offset="100%" stop-color="#C88D55"/>
+    </linearGradient>
+    <linearGradient id="boardB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDA971"/>
+      <stop offset="100%" stop-color="#B97B40"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="420" rx="220" ry="22" fill="#5C3A21" fill-opacity="0.14"/>
+  <!-- Vertical Tongue-and-Groove Lambri Wall Cladding -->
+  <g transform="translate(115, 55)">
+    <rect x="0" y="15" width="76" height="340" rx="4" fill="url(#boardA)" stroke="#8B5A2B" stroke-width="1.5"/>
+    <rect x="82" y="5" width="76" height="350" rx="4" fill="url(#boardB)" stroke="#8B5A2B" stroke-width="1.5"/>
+    <rect x="164" y="15" width="76" height="340" rx="4" fill="url(#boardA)" stroke="#8B5A2B" stroke-width="1.5"/>
+    <rect x="246" y="0" width="76" height="355" rx="4" fill="url(#boardB)" stroke="#8B5A2B" stroke-width="1.5"/>
+    <rect x="328" y="15" width="76" height="340" rx="4" fill="url(#boardA)" stroke="#8B5A2B" stroke-width="1.5"/>
+    <!-- Groove Shadows -->
+    <rect x="76" y="15" width="6" height="340" fill="#5C3A21" fill-opacity="0.3"/>
+    <rect x="158" y="15" width="6" height="340" fill="#5C3A21" fill-opacity="0.3"/>
+    <rect x="240" y="15" width="6" height="340" fill="#5C3A21" fill-opacity="0.3"/>
+    <rect x="322" y="15" width="6" height="340" fill="#5C3A21" fill-opacity="0.3"/>
+    <!-- Woodgrain & Knots -->
+    <path d="M35 30C42 120 26 220 38 335" stroke="#8B5A2B" stroke-opacity="0.32" stroke-width="2"/>
+    <ellipse cx="42" cy="145" rx="6" ry="11" fill="#8B5A2B" fill-opacity="0.32"/>
+    <path d="M120 25C110 130 134 240 118 335" stroke="#5C3A21" stroke-opacity="0.28" stroke-width="2"/>
+    <path d="M202 35C214 140 192 230 205 335" stroke="#8B5A2B" stroke-opacity="0.32" stroke-width="2"/>
+    <ellipse cx="282" cy="215" rx="7" ry="13" fill="#5C3A21" fill-opacity="0.3"/>
+    <path d="M366 30C356 140 378 240 364 335" stroke="#8B5A2B" stroke-opacity="0.32" stroke-width="2"/>
+  </g>
+</svg>

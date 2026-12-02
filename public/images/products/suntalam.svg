@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="100%" stop-color="#E4DACB"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="405" rx="220" ry="26" fill="#5C3A21" fill-opacity="0.14"/>
+  <!-- Fanned Suntalam Melamine Samples -->
+  <g transform="translate(320, 385)">
+    <rect x="-150" y="-295" width="160" height="270" rx="10" transform="rotate(-18)" fill="#FFFFFF" stroke="#D1C7B8" stroke-width="2"/>
+    <rect x="-105" y="-305" width="160" height="270" rx="10" transform="rotate(-7)" fill="#D8C8B4" stroke="#B6A38C" stroke-width="2"/>
+    <rect x="-55" y="-305" width="160" height="270" rx="10" transform="rotate(4)" fill="#C6915E" stroke="#8B5A2B" stroke-width="2"/>
+    <rect x="-5" y="-295" width="160" height="270" rx="10" transform="rotate(15)" fill="#5C3A21" stroke="#3D2413" stroke-width="2"/>
+    <rect x="45" y="-275" width="160" height="270" rx="10" transform="rotate(26)" fill="#2D6A4F" stroke="#1B4332" stroke-width="2"/>
+  </g>
+  <!-- Foreground Particleboard Cross-section Bar -->
+  <rect x="115" y="340" width="410" height="48" rx="6" fill="#C9A87E" stroke="#8B5A2B" stroke-width="2"/>
+  <rect x="115" y="340" width="410" height="9" rx="3" fill="#F7F4EF"/>
+  <rect x="115" y="379" width="410" height="9" rx="3" fill="#F7F4EF"/>
+  <circle cx="155" cy="364" r="3" fill="#8B5A2B" fill-opacity="0.45"/>
+  <circle cx="195" cy="360" r="2.5" fill="#5C3A21" fill-opacity="0.45"/>
+  <circle cx="245" cy="367" r="3.5" fill="#8B5A2B" fill-opacity="0.45"/>
+  <circle cx="315" cy="362" r="2.5" fill="#5C3A21" fill-opacity="0.45"/>
+  <circle cx="385" cy="366" r="3" fill="#8B5A2B" fill-opacity="0.45"/>
+  <circle cx="455" cy="361" r="3" fill="#5C3A21" fill-opacity="0.45"/>
+</svg>

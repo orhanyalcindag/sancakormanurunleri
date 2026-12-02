@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8F0EA"/>
+      <stop offset="100%" stop-color="#EFE9DF"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5A2B"/>
+      <stop offset="100%" stop-color="#5C3A21"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <!-- Garden Leaf Silhouette Accent -->
+  <circle cx="510" cy="105" r="85" fill="#2D6A4F" fill-opacity="0.14"/>
+  <path d="M510 55C540 85 545 125 510 155C475 125 480 85 510 55Z" fill="#2D6A4F" fill-opacity="0.24"/>
+  <!-- Grooved Outdoor Decking Planks -->
+  <g transform="translate(75, 130)">
+    <rect x="0" y="0" width="490" height="46" rx="5" fill="url(#deck)"/>
+    <line x1="12" y1="12" x2="478" y2="12" stroke="#3B2313" stroke-width="2"/>
+    <line x1="12" y1="23" x2="478" y2="23" stroke="#3B2313" stroke-width="2"/>
+    <line x1="12" y1="34" x2="478" y2="34" stroke="#3B2313" stroke-width="2"/>
+
+    <rect x="0" y="58" width="490" height="46" rx="5" fill="#A06B38"/>
+    <line x1="12" y1="70" x2="478" y2="70" stroke="#5C3A21" stroke-width="2"/>
+    <line x1="12" y1="81" x2="478" y2="81" stroke="#5C3A21" stroke-width="2"/>
+    <line x1="12" y1="92" x2="478" y2="92" stroke="#5C3A21" stroke-width="2"/>
+
+    <rect x="0" y="116" width="490" height="46" rx="5" fill="url(#deck)"/>
+    <line x1="12" y1="128" x2="478" y2="128" stroke="#3B2313" stroke-width="2"/>
+    <line x1="12" y1="139" x2="478" y2="139" stroke="#3B2313" stroke-width="2"/>
+    <line x1="12" y1="150" x2="478" y2="150" stroke="#3B2313" stroke-width="2"/>
+
+    <rect x="0" y="174" width="490" height="46" rx="5" fill="#B57D47"/>
+    <line x1="12" y1="186" x2="478" y2="186" stroke="#6E441F" stroke-width="2"/>
+    <line x1="12" y1="197" x2="478" y2="197" stroke="#6E441F" stroke-width="2"/>
+    <line x1="12" y1="208" x2="478" y2="208" stroke="#6E441F" stroke-width="2"/>
+  </g>
+  <!-- Hidden Decking Clips -->
+  <rect x="190" y="177" width="22" height="10" rx="2" fill="#1B4332"/>
+  <rect x="420" y="235" width="22" height="10" rx="2" fill="#1B4332"/>
+  <rect x="260" y="293" width="22" height="10" rx="2" fill="#1B4332"/>
+</svg>

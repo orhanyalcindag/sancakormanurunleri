@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAE3D6"/>
+      <stop offset="100%" stop-color="#D7CEC0"/>
+    </linearGradient>
+    <linearGradient id="phenolic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4B2E1B"/>
+      <stop offset="100%" stop-color="#2D1A0E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="405" rx="235" ry="28" fill="#1E1B18" fill-opacity="0.14"/>
+  <!-- Film-Faced Plywood Sheet Stack -->
+  <polygon points="85,220 380,105 565,175 270,295" fill="url(#phenolic)"/>
+  <!-- Multi-Ply Birch Edge Detail (9-ply layered lines) -->
+  <polygon points="85,220 270,295 270,355 85,280" fill="#E8CFA7" stroke="#5C3A21" stroke-width="1.5"/>
+  <polygon points="270,295 565,175 565,235 270,355" fill="#C9A271" stroke="#5C3A21" stroke-width="1.5"/>
+  <!-- Ply Layers on Left Edge -->
+  <line x1="85" y1="230" x2="270" y2="305" stroke="#8B5A2B" stroke-width="2"/>
+  <line x1="85" y1="240" x2="270" y2="315" stroke="#B6804B" stroke-width="2"/>
+  <line x1="85" y1="250" x2="270" y2="325" stroke="#8B5A2B" stroke-width="2"/>
+  <line x1="85" y1="260" x2="270" y2="335" stroke="#B6804B" stroke-width="2"/>
+  <line x1="85" y1="270" x2="270" y2="345" stroke="#8B5A2B" stroke-width="2"/>
+  <!-- Ply Layers on Right Edge -->
+  <line x1="270" y1="305" x2="565" y2="185" stroke="#784C26" stroke-width="2"/>
+  <line x1="270" y1="315" x2="565" y2="195" stroke="#A67443" stroke-width="2"/>
+  <line x1="270" y1="325" x2="565" y2="205" stroke="#784C26" stroke-width="2"/>
+  <line x1="270" y1="335" x2="565" y2="215" stroke="#A67443" stroke-width="2"/>
+  <line x1="270" y1="345" x2="565" y2="225" stroke="#784C26" stroke-width="2"/>
+  <!-- Subtle Phenolic Grid Sheen -->
+  <path d="M180 185L365 255M280 145L465 215" stroke="#8B5A2B" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Green Marine Seal Stamp -->
+  <rect x="330" y="165" width="76" height="36" rx="6" transform="rotate(-21 330 165)" fill="#2D6A4F" stroke="#52B788" stroke-width="1.5"/>
+</svg>

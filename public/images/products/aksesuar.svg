@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F4EF"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="400" rx="235" ry="26" fill="#5C3A21" fill-opacity="0.14"/>
+  <!-- PVC Edge Banding Rolls -->
+  <g transform="translate(175, 220)">
+    <circle cx="0" cy="0" r="88" fill="#5C3A21"/>
+    <circle cx="0" cy="0" r="72" fill="#8B5A2B"/>
+    <circle cx="0" cy="0" r="46" fill="#EFE9DF"/>
+    <circle cx="0" cy="0" r="32" fill="#C4B6A2"/>
+  </g>
+  <g transform="translate(325, 240)">
+    <circle cx="0" cy="0" r="95" fill="#1B4332"/>
+    <circle cx="0" cy="0" r="78" fill="#2D6A4F"/>
+    <circle cx="0" cy="0" r="48" fill="#EFE9DF"/>
+    <circle cx="0" cy="0" r="34" fill="#C4B6A2"/>
+  </g>
+  <g transform="translate(465, 260)">
+    <circle cx="0" cy="0" r="82" fill="#D5C7B4"/>
+    <circle cx="0" cy="0" r="66" fill="#FFFFFF" stroke="#B6A590" stroke-width="2"/>
+    <circle cx="0" cy="0" r="42" fill="#EFE9DF"/>
+    <circle cx="0" cy="0" r="28" fill="#B6A590"/>
+  </g>
+  <!-- Edge Banding Strip Tail -->
+  <path d="M325 335H540V365H300" fill="#2D6A4F" fill-opacity="0.18"/>
+  <rect x="140" y="348" width="380" height="20" rx="5" fill="#8B5A2B"/>
+  <rect x="140" y="348" width="380" height="6" rx="2" fill="#C8935E"/>
+</svg>

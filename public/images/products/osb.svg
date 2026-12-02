@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2ECE2"/>
+      <stop offset="100%" stop-color="#E2D7C6"/>
+    </linearGradient>
+    <linearGradient id="osbTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFB26B"/>
+      <stop offset="100%" stop-color="#C18C42"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="405" rx="235" ry="26" fill="#5C3A21" fill-opacity="0.14"/>
+  <!-- Stacked OSB-3 Panels -->
+  <g transform="translate(80, 145)">
+    <polygon points="20,165 290,55 480,120 210,235" fill="#B57E38"/>
+    <polygon points="20,165 210,235 210,260 20,190" fill="#9E6A2A"/>
+    <polygon points="210,235 480,120 480,145 210,260" fill="#82541F"/>
+  </g>
+  <g transform="translate(80, 110)">
+    <polygon points="20,165 290,55 480,120 210,235" fill="url(#osbTop)" stroke="#8B5A2B" stroke-width="1.5"/>
+    <polygon points="20,165 210,235 210,258 20,188" fill="#A67231"/>
+    <polygon points="210,235 480,120 480,143 210,258" fill="#895922"/>
+    <!-- Oriented Wood Flakes Pattern -->
+    <g fill="#8B5A2B" fill-opacity="0.38">
+      <rect x="150" y="130" width="28" height="10" rx="2" transform="rotate(-18 150 130)"/>
+      <rect x="210" y="110" width="34" height="11" rx="2" transform="rotate(14 210 110)"/>
+      <rect x="260" y="90" width="26" height="9" rx="2" transform="rotate(-24 260 90)"/>
+      <rect x="315" y="118" width="32" height="10" rx="2" transform="rotate(8 315 118)"/>
+      <rect x="190" y="160" width="30" height="11" rx="2" transform="rotate(20 190 160)"/>
+      <rect x="255" y="145" width="36" height="10" rx="2" transform="rotate(-12 255 145)"/>
+      <rect x="340" y="138" width="28" height="10" rx="2" transform="rotate(-22 340 138)"/>
+      <rect x="220" y="190" width="28" height="9" rx="2" transform="rotate(-8 220 190)"/>
+    </g>
+    <g fill="#F6D8A4" fill-opacity="0.55">
+      <rect x="175" y="142" width="24" height="8" rx="2" transform="rotate(12 175 142)"/>
+      <rect x="245" y="122" width="28" height="8" rx="2" transform="rotate(-15 245 122)"/>
+      <rect x="295" y="104" width="26" height="8" rx="2" transform="rotate(18 295 104)"/>
+      <rect x="290" y="165" width="32" height="9" rx="2" transform="rotate(6 290 165)"/>
+      <rect x="370" y="122" width="26" height="8" rx="2" transform="rotate(-10 370 122)"/>
+    </g>
+  </g>
+  <!-- Moisture-Resistant OSB-3 Green Stamp -->
+  <rect x="125" y="110" width="96" height="32" rx="6" fill="#1B4332"/>
+  <circle cx="143" cy="126" r="5" fill="#52B788"/>
+  <rect x="155" y="122" width="52" height="8" rx="4" fill="#EFE9DF"/>
+</svg>

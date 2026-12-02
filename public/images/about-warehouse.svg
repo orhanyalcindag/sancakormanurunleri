@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="65%" stop-color="#223D30"/>
+      <stop offset="100%" stop-color="#15261E"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="120" y1="0" x2="580" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F4EF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F4EF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="440" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="100%" stop-color="#D8CFC1"/>
+    </linearGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D49A6A"/>
+      <stop offset="100%" stop-color="#8B5A2B"/>
+    </linearGradient>
+    <linearGradient id="walnut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8A5834"/>
+      <stop offset="100%" stop-color="#4A2D18"/>
+    </linearGradient>
+    <linearGradient id="pine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6BA8A"/>
+      <stop offset="100%" stop-color="#B97D45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <!-- Clerestory Windows & Light Beams -->
+  <rect x="70" y="34" width="180" height="36" rx="4" fill="#F7F4EF" fill-opacity="0.85"/>
+  <rect x="310" y="34" width="180" height="36" rx="4" fill="#F7F4EF" fill-opacity="0.85"/>
+  <rect x="550" y="34" width="180" height="36" rx="4" fill="#F7F4EF" fill-opacity="0.72"/>
+  <polygon points="70,70 250,70 430,450 180,450" fill="url(#sun)"/>
+  <polygon points="310,70 490,70 670,450 420,450" fill="url(#sun)"/>
+  <!-- Steel Warehouse Trusses -->
+  <path d="M0 110H800M275 0V450M525 0V450" stroke="#2D6A4F" stroke-width="6"/>
+  <path d="M0 110L275 40L525 110L800 40" stroke="#52B788" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Warehouse Floor -->
+  <polygon points="0,450 800,450 800,600 0,600" fill="url(#floor)"/>
+  <line x1="0" y1="450" x2="800" y2="450" stroke="#8B5A2B" stroke-opacity="0.3" stroke-width="2"/>
+  <!-- High Rack Shelving Left -->
+  <rect x="48" y="140" width="205" height="310" fill="#132D21" stroke="#2D6A4F" stroke-width="3"/>
+  <line x1="48" y1="245" x2="253" y2="245" stroke="#52B788" stroke-width="4"/>
+  <line x1="48" y1="348" x2="253" y2="348" stroke="#52B788" stroke-width="4"/>
+  <!-- Stacked Sheets on Rack -->
+  <rect x="62" y="168" width="176" height="72" rx="3" fill="url(#pine)"/>
+  <path d="M62 186H238M62 204H238M62 222H238" stroke="#8B5A2B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="62" y="272" width="176" height="71" rx="3" fill="url(#oak)"/>
+  <path d="M62 290H238M62 308H238M62 326H238" stroke="#5C3A21" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="62" y="375" width="176" height="70" rx="3" fill="url(#walnut)"/>
+  <path d="M62 392H238M62 410H238M62 428H238" stroke="#2D1A0D" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Center-Right Lumber Pallet Stack -->
+  <rect x="315" y="295" width="430" height="155" rx="4" fill="#0F241B" fill-opacity="0.22"/>
+  <rect x="305" y="422" width="420" height="22" rx="2" fill="#5C3A21"/>
+  <rect x="330" y="427" width="40" height="12" fill="#2A1A0E"/>
+  <rect x="495" y="427" width="40" height="12" fill="#2A1A0E"/>
+  <rect x="660" y="427" width="40" height="12" fill="#2A1A0E"/>
+  <!-- Layered Lumber Planks -->
+  <rect x="300" y="392" width="430" height="30" rx="3" fill="url(#pine)"/>
+  <rect x="300" y="360" width="430" height="30" rx="3" fill="url(#oak)"/>
+  <rect x="300" y="328" width="430" height="30" rx="3" fill="url(#pine)"/>
+  <rect x="300" y="296" width="430" height="30" rx="3" fill="url(#oak)"/>
+  <rect x="320" y="264" width="390" height="30" rx="3" fill="url(#walnut)"/>
+  <!-- End-grain Timber Blocks on Foreground Right -->
+  <g transform="translate(560, 264)">
+    <rect x="0" y="0" width="44" height="30" rx="2" fill="#E9C69D" stroke="#5C3A21" stroke-width="1.5"/>
+    <circle cx="22" cy="15" r="8" stroke="#8B5A2B" stroke-opacity="0.55" stroke-width="1.4"/>
+    <circle cx="22" cy="15" r="4" stroke="#8B5A2B" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="46" y="0" width="44" height="30" rx="2" fill="#DFB282" stroke="#5C3A21" stroke-width="1.5"/>
+    <circle cx="68" cy="15" r="8" stroke="#8B5A2B" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="92" y="0" width="44" height="30" rx="2" fill="#E9C69D" stroke="#5C3A21" stroke-width="1.5"/>
+  </g>
+  <!-- Crisp Green Quality Badge Stamp Visual -->
+  <circle cx="680" cy="160" r="46" fill="#2D6A4F" fill-opacity="0.92" stroke="#52B788" stroke-width="2"/>
+  <path d="M680 132L695 152H687L700 168H690L703 183H657L670 168H660L673 152H665L680 132Z" fill="#EFE9DF"/>
+</svg>
