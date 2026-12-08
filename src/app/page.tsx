@@ -106,6 +106,13 @@ export default function HomePage() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
+              <Link
+                href="/#kartelalar"
+                className="inline-flex items-center gap-2 rounded-xl bg-white/12 hover:bg-white/20 border border-white/25 text-white px-5 py-4 text-sm sm:text-base font-semibold backdrop-blur-sm transition-all hover:-translate-y-0.5"
+              >
+                <span>Dijital Kartelalar</span>
+              </Link>
+
               <a
                 href={whatsappHeroUrl}
                 target="_blank"

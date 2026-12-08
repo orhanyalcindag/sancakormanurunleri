@@ -257,15 +257,23 @@ export function RfqForm({ categories, whatsappNumber }: RfqFormProps) {
 
       {/* Details */}
       <div className="space-y-1.5">
-        <label className="block text-xs font-bold uppercase tracking-wide text-[#5C3A21]">
-          Tahmini Ebat / Adet / Metreküp Notu *
-        </label>
+        <div className="flex items-center justify-between gap-2">
+          <label className="block text-xs font-bold uppercase tracking-wide text-[#5C3A21]">
+            Tahmini Ebat / Adet / Renk Kodu Notu *
+          </label>
+          <a
+            href="/#kartelalar"
+            className="text-xs font-semibold text-[#2D6A4F] hover:text-[#1B4332] underline underline-offset-2"
+          >
+            Dijital Kartelalara Bak →
+          </a>
+        </div>
         <textarea
           rows={4}
           required
           value={details}
           onChange={(e) => setDetails(e.target.value)}
-          placeholder="Örn: 30 plaka 18 mm beyaz MDF-Lam, 15 adet 5x10x400 inşaatlık ladin kereste ve kenar bandı..."
+          placeholder="Örn: 30 plaka 18 mm Yıldız Entegre Vizon MDF-Lam, 15 adet 5x10x400 inşaatlık ladin kereste ve kenar bandı..."
           className="w-full rounded-xl border border-[#8B5A2B]/20 bg-[#F7F4EF]/60 px-4 py-3 text-sm text-[#1E1B18] focus:outline-none focus:ring-2 focus:ring-[#2D6A4F]/40 focus:border-[#2D6A4F]"
         />
       </div>
